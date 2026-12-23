@@ -1,4 +1,4 @@
-# What may AI do alone, and what needs a human yes?
+# What may AI do in autonomy, and what needs a human approval?
 
 By Massimo Baccaro, strategy and governance in life sciences, Basel. Reach me on [LinkedIn](https://www.linkedin.com/in/massimobaccaro).
 
