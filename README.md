@@ -4,7 +4,7 @@ By Massimo Baccaro, strategy and governance in life sciences, Basel. Reach me on
 
 A small kit to set decision rights for your own use of artificial intelligence (AI) at work. It is made for team leads and specialists in pharma and other regulated work who have started to use an AI assistant and want to stay in control of what it does. No programming is needed. The kit is 3 short text files. The overrule log I keep beside it is shared for reading.
 
-AI reinvents nothing here. Use it inside the workflow you already run, and it gathers, structures, consolidates, analyses, ranks and recommends. It has to be transparent about what is a fact and what is an assumption, and you have to check both. The decision stays with a person.
+AI does not reinvent the material of your work, meaning the data, the questions and the decisions. For your own use, start inside the workflow you already run, where AI gathers, structures, consolidates, analyses, ranks and recommends. It has to be transparent about what is a fact and what is an assumption, and you have to check both. The decision stays with a person. For a team, what has to be reinvented is how to make AI work, how to adopt it and how to make it sustainable. That is the subject of the [playbook](playbook/).
 
 ## Where to go
 
