@@ -1,4 +1,4 @@
-# What may AI do in autonomy, and when it needs human approval
+# What AI may do in autonomy, and when it needs human approval
 
 By Massimo Baccaro, strategy and governance in life sciences, Basel. Reach me on [LinkedIn](https://www.linkedin.com/in/massimobaccaro).
 
