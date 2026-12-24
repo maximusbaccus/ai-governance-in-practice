@@ -6,6 +6,8 @@ Closing the gap between AI tools and the governance forums where decisions get m
 
 This playbook argues that artificial intelligence (AI) in the strategic functions of pharmaceutical development fails because of how the organisation processes information, makes decisions and protects its existing power structures.
 
+With AI, the material stays the same. The data, the questions and the decisions are the ones you already work with. What has to be reinvented is how you make AI work, how people adopt it and how you make it sustainable. In the [3 layers below](#the-3-layers-as-a-diagnostic), making it work is layer 2, integration and transparency. Adopting it and making it sustainable is layer 3.
+
 The BCG 10-20-70 rule (BCG, February 2025) points the same way. Organisations that deploy AI at scale put 10 percent of the effort into algorithms, 20 percent into the technology stack and 70 percent into people and processes. It is a rule of effort, not a measurement.
 
 In 2026 I completed the MIT Professional Education course "Applied Agentic AI for Organizational Transformation". In its closing webinar a member of the faculty said, about the field in general, that the biggest barriers to progress are not technical but institutional.
